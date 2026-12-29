@@ -1,0 +1,19 @@
+# Strictly ignore all UK Biobank data, outputs, and local artifacts
+data_raw/
+output/
+*.csv
+*.tsv
+*.rds
+*.RData
+*.rda
+*.xlsx
+*.xls
+*.docx
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.zip
+.Rhistory
+.Rproj.user/
+Rplots.pdf
